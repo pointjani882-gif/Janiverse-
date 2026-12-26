@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Janiverse OS</string>
+    <string name="os_subtitle">HYBRID AI SERVER ECOSYSTEM</string>
+    <string name="os_version">v1.0 • Self-Hosted</string>
+    <string name="nav_core">Core</string>
+    <string name="nav_ai">AI Core</string>
+    <string name="nav_cloud">Cloud</string>
+    <string name="nav_modules">Modules</string>
+    <string name="nav_nodes">Nodes</string>
+    <string name="local_only_badge">100% SELF-HOSTED</string>
+    <string name="firebase_disabled_notice">External cloud AI is not connected. Running on Janiverse built-in local engine (zero external services).</string>
+</resources>

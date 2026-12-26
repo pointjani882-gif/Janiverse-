@@ -1,0 +1,6 @@
+{
+  "name": "Janiverse OS",
+  "description": "Personal hybrid AI server ecosystem and mobile control plane with local SQLite, personal cloud, automation, live telemetry, and Gemini AI administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
